@@ -1,0 +1,13 @@
+build/
+out/
+bin/
+.idea/
+.settings/
+.classpath
+.project
+*.class
+*.log
+*.pdb
+*.exe
+*.lib
+*.dic
